@@ -1,3 +1,24 @@
+# Finance and quantitative engineering — research landscape
+
+Finance encompasses monetary institutions, allocation of capital, financial contracts, market design, risk transfer and the infrastructure that makes these possible. Quantitative finance is one territory, not the whole map.
+
+| Territory | Institutional or primary-source entry point | Investigation |
+|---|---|---|
+| Money and banking | [Bank of England: money creation](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy), [FRED](https://fred.stlouisfed.org/) | What constrains a bank's ability to create deposits? |
+| Corporate finance | [SEC EDGAR](https://www.sec.gov/edgar/search/), [Damodaran](https://pages.stern.nyu.edu/~adamodar/) | How can earnings rise while cash runs out? |
+| Markets | [Nasdaq technical specifications](https://www.nasdaqtrader.com/Trader.aspx?id=TechnicalSpecs), [CME education](https://www.cmegroup.com/education.html) | How do matching and clearing make transactions possible? |
+| Asset management | [Kenneth French Data Library](https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/data_library.html) | When does apparent diversification conceal common exposures? |
+| Derivatives | [QuantLib](https://github.com/lballabio/QuantLib), [OCC](https://www.theocc.com/) | Why can dynamic replication fail in practice? |
+| Systemic risk | [BIS](https://www.bis.org/), [Financial Crisis Inquiry Commission report](https://www.govinfo.gov/content/pkg/GPO-FCIC/pdf/GPO-FCIC.pdf) | How do individually rational actions amplify collective fragility? |
+| Quant and technology | [Jane Street](https://www.janestreet.com/), [ABIDES](https://github.com/abides-sim/abides) | What connects signal quality, execution, latency and risk? |
+| Professional competence | [FINRA qualifications](https://www.finra.org/registration-exams-ce/qualification-exams) | What is codified versus learned on the job? |
+
+Explore [Trace](Trace/README.md), [Investigations](Investigations/README.md), [Operation](Operation/README.md), and [Projects](Projects/README.md). Sources are research leads, not claims of completed inspection. The first proposed engineering demonstration is an [exchange simulator](Projects/Market_Exchange/README.md).
+
+---
+
+## Preserved earlier quantitative research survey
+
 # Quantitative research and market simulation — research landscape
 
 Initial survey, 2026-12-04. Empty repository; provisional scope: reproducible quantitative finance experiments and market mechanisms, not trading recommendations. Use historical or simulated data before considering any live system.

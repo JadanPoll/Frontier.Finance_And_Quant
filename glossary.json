@@ -1,0 +1,85 @@
+{
+  "description": "Initial recognition vocabulary; terms link to mechanisms rather than trading advice. Local provisional schema, not yet integrated with FKEN routing.",
+  "terms": [
+    {
+      "term": "bid",
+      "definition": "Highest displayed buying price at a venue"
+    },
+    {
+      "term": "ask",
+      "definition": "Lowest displayed selling price at a venue"
+    },
+    {
+      "term": "spread",
+      "definition": "Difference between best ask and best bid"
+    },
+    {
+      "term": "limit order",
+      "definition": "Order with a price constraint"
+    },
+    {
+      "term": "market order",
+      "definition": "Order seeking immediate execution without a specified limit price"
+    },
+    {
+      "term": "market impact",
+      "definition": "Price changes associated with executing or revealing an order"
+    },
+    {
+      "term": "adverse selection",
+      "definition": "Trading against counterparties with superior information"
+    },
+    {
+      "term": "inventory risk",
+      "definition": "Exposure from holding positions whose values can change"
+    },
+    {
+      "term": "slippage",
+      "definition": "Difference between a reference price and actual execution price"
+    },
+    {
+      "term": "clearing",
+      "definition": "Determining and managing transaction obligations before settlement"
+    },
+    {
+      "term": "settlement",
+      "definition": "Final transfer of securities and funds"
+    },
+    {
+      "term": "duration",
+      "definition": "Interest-rate sensitivity measure for fixed-income cash flows"
+    },
+    {
+      "term": "delta",
+      "definition": "Local sensitivity of derivative value to underlying price"
+    },
+    {
+      "term": "implied volatility",
+      "definition": "Volatility parameter inferred from a quoted option price under a model"
+    },
+    {
+      "term": "look-ahead bias",
+      "definition": "Using information unavailable at the decision time"
+    },
+    {
+      "term": "survivorship bias",
+      "definition": "Distortion from excluding entities that disappeared"
+    },
+    {
+      "term": "drawdown",
+      "definition": "Decline from a previous portfolio value peak"
+    },
+    {
+      "term": "cash flow",
+      "definition": "Movement of cash into or out of an entity"
+    },
+    {
+      "term": "working capital",
+      "definition": "Current assets less current liabilities; operating definitions vary"
+    },
+    {
+      "term": "capital structure",
+      "definition": "Mix of debt, equity and other financing claims"
+    }
+  ]
+}
